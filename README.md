@@ -43,7 +43,8 @@ Prediccion-de-Personas-Desaparecidas-en-Ecuador-2017-2025/
 
 ## Capturas de pantalla
 
-[Agregar captura aquí]
+<img width="693" height="363" alt="image" src="https://github.com/user-attachments/assets/8763df9d-c587-4a1b-961b-59d6eac1df70" />
+
 
 ## Instalación y ejecución local
 
